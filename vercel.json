@@ -26,6 +26,8 @@
     "LOG_CHANNEL": "stderr",
     "SESSION_DRIVER": "cookie",
     "CACHE_STORE": "array",
-    "APP_DEBUG": "true"
+    "APP_DEBUG": "true",
+    "APP_KEY": "base64:x1Xex+YwnxYp6LzDF46QfqiwHY4EmY3g0gYJNiO1dOg=",
+    "QUEUE_CONNECTION": "sync"
   }
 }
